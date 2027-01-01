@@ -1,7 +1,8 @@
 # Business_Overview_dashboard
 E-commerce Customer Behaviour Analysis using Python, SQL, and Power BI. This project uses RFM analysis (Recency, Frequency, and Monetary) to understand customer purchasing patterns, segment customers, identify potential churn, and generate business insights through interactive dashboards.
 
-#Project Overflow
+#Project_Overflow
+
 Step 1 — Business Requirements Document. Defined scope, business questions, key definitions, and success criteria before any data work began.
 
 Step 2 — SQL, Data Cleaning and Exploration. Imported both raw sheets into SQL Server, corrected data types, resolved a mixed date format issue affecting over half the dataset, removed 32,907 exact duplicate rows, and validated row counts at every step against the published UCI total.
